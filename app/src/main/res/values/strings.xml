@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApplication01</string>
+    <string name="happy_birthday_text">Happy Birthday!</string>
+    <string name="signature_text">From 程兆勋</string>
+</resources>
